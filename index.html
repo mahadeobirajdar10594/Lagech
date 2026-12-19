@@ -1,0 +1,314 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>LAGECH | हवं ते, लगेच!</title>
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="responsive.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="footer.html">
+
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+
+        <a href="images/lagecg fresh  logo.webp" class="logo">
+            <span class="logo-icon">🥬</span>
+            LAGECH<span class="logo-dot">.</span>
+        </a>
+
+        <nav class="nav-links" id="navLinks">
+            <a href="index.html" class="active">Home</a>
+            <a href="#categories">Categories</a>
+            <a href="#products">Products</a>
+            <a href="#offers">Offers</a>
+            <a href="#footer">Contact</a>
+        </nav>
+
+        <div class="nav-actions">
+
+            <div class="search-box">
+                <span>🔍</span>
+                <input type="text" id="searchInput"
+                    placeholder="Search groceries...">
+            </div>
+
+            <button class="cart-btn" id="cartButton">
+                🛒 <span>Cart</span>
+                <span id="cartCount">0</span>
+            </button>
+
+            <a href="#login" class="login-btn">Login</a>
+
+            <button class="menu-btn" id="menuBtn"
+                aria-label="Toggle navigation">☰</button>
+
+        </div>
+
+    </header>
+
+
+    <!-- HERO SECTION -->
+    <main>
+
+        <section class="hero">
+
+            <div class="hero-content">
+
+                <span class="hero-label">
+                    🌿 FRESHNESS AT YOUR DOORSTEP
+                </span>
+
+                <h1>
+                    Fresh groceries,<br>
+                    <span>Delivered Quickly.</span>
+                </h1>
+
+                <p>
+                    From fresh fruits to daily essentials,
+                    get everything you need at your doorstep.
+                </p>
+
+                <h2 class="tagline">हवं ते, लगेच!</h2>
+
+                <div class="hero-buttons">
+                    <a href="#products" class="primary-btn">
+                        Shop Now →
+                    </a>
+
+                    <a href="#categories" class="secondary-btn">
+                        Explore Categories
+                    </a>
+                </div>
+
+                <div class="hero-features">
+                    <span>✓ Fresh Products</span>
+                    <span>✓ Easy Shopping</span>
+                    <span>✓ Quick Delivery</span>
+                </div>
+
+            </div>
+
+            <div class="hero-image">
+                <img
+                    src="https://images.unsplash.com/photo-1542838132-92c53300491e?w=900"
+                    alt="Fresh vegetables and groceries">
+                
+                <div class="floating-card">
+                    <span>🥑</span>
+                    <div>
+                        <strong>Fresh & Healthy</strong>
+                        <small>Everyday essentials</small>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- CATEGORIES -->
+        <section class="section" id="categories">
+
+            <div class="section-heading">
+                <div>
+                    <span class="section-label">SHOP BY CATEGORY</span>
+                    <h2>Explore Categories</h2>
+                    <p>Everything you need, all in one place.</p>
+                </div>
+
+                <a href="#products" class="view-link">View All →</a>
+            </div>
+
+            <div class="category-grid">
+
+                <div class="category-card">
+                    <span>🍎</span>
+                    <h3>Fresh Fruits</h3>
+                    <p>Healthy and juicy</p>
+                </div>
+
+                <div class="category-card">
+                    <span>🥦</span>
+                    <h3>Vegetables</h3>
+                    <p>Farm fresh picks</p>
+                </div>
+
+                <div class="category-card">
+                    <span>🥛</span>
+                    <h3>Dairy Products</h3>
+                    <p>Fresh everyday</p>
+                </div>
+
+                <div class="category-card">
+                    <span>🍞</span>
+                    <h3>Bakery</h3>
+                    <p>Freshly baked</p>
+                </div>
+
+                <div class="category-card">
+                    <span>🍪</span>
+                    <h3>Snacks</h3>
+                    <p>Tasty treats</p>
+                </div>
+
+                <div class="category-card">
+                    <span>🧴</span>
+                    <h3>Daily Needs</h3>
+                    <p>Home essentials</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- OFFER SECTION -->
+        <section class="offer-section" id="offers">
+
+            <div class="offer-content">
+                <span>🎉 SPECIAL OFFER</span>
+
+                <h2>Fresh Deals, Happy Meals!</h2>
+
+                <p>Enjoy special savings on your daily grocery shopping.</p>
+
+                <a href="#products" class="offer-btn">
+                    Explore Offers →
+                </a>
+            </div>
+
+            <div class="offer-emoji">🛍️</div>
+
+        </section>
+
+
+        <!-- FEATURED PRODUCTS -->
+        <section class="section" id="products">
+
+            <div class="section-heading">
+                <div>
+                    <span class="section-label">OUR SELECTION</span>
+                    <h2>Popular Products</h2>
+                    <p>Our customers' everyday favourites.</p>
+                </div>
+
+                <a href="#images/hero image" class="view-link">View All →</a>
+            </div>
+
+            <div class="product-grid" id="productGrid">
+
+                <div class="product-card" data-name="Fresh Apples">
+                    <span class="product-badge">Popular</span>
+                    <div class="product-image">🍎</div>
+                    <div class="product-info">
+                        <small>Fresh Fruits</small>
+                        <h3>Fresh Apples</h3>
+                        <p>₹120 / kg</p>
+                        <button class="add-btn" data-product="Fresh Apples">
+                            + Add to Cart
+                        </button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-name="Fresh Broccoli">
+                    <span class="product-badge">Fresh</span>
+                    <div class="product-image">🥦</div>
+                    <div class="product-info">
+                        <small>Vegetables</small>
+                        <h3>Fresh Broccoli</h3>
+                        <p>₹60 / piece</p>
+                        <button class="add-btn" data-product="Fresh Broccoli">
+                            + Add to Cart
+                        </button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-name="Milk">
+                    <div class="product-image">🥛</div>
+                    <div class="product-info">
+                        <small>Dairy</small>
+                        <h3>Fresh Milk</h3>
+                        <p>₹30 / 500ml</p>
+                        <button class="add-btn" data-product="Milk">
+                            + Add to Cart
+                        </button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-name="Fresh Bread">
+                    <div class="product-image">🍞</div>
+                    <div class="product-info">
+                        <small>Bakery</small>
+                        <h3>Fresh Bread</h3>
+                        <p>₹40 / pack</p>
+                        <button class="add-btn" data-product="Fresh Bread">
+                            + Add to Cart
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+
+            <p id="noProducts" class="no-products" hidden>
+                No products found. Try another search.
+            </p>
+
+        </section>
+
+
+        <!-- WHY LAGECH -->
+        <section class="why-section">
+
+            <div class="section-heading centered">
+                <div>
+                    <span class="section-label">WHY CHOOSE US?</span>
+                    <h2>Shopping Made Simple</h2>
+                    <p>We make your daily shopping easier.</p>
+                </div>
+            </div>
+
+            <div class="benefits-grid">
+
+                <div class="benefit-card">
+                    <span>🌱</span>
+                    <h3>Fresh Quality</h3>
+                    <p>Carefully selected fresh products.</p>
+                </div>
+
+                <div class="benefit-card">
+                    <span>🚚</span>
+                    <h3>Quick Delivery</h3>
+                    <p>Convenient doorstep delivery.</p>
+                </div>
+
+                <div class="benefit-card">
+                    <span>💳</span>
+                    <h3>Easy Payments</h3>
+                    <p>Simple and convenient checkout.</p>
+                </div>
+
+                <div class="benefit-card">
+                    <span>❤️</span>
+                    <h3>Customer First</h3>
+                    <p>Your satisfaction matters to us.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- JavaScript File -->
+    <script src="js/script.js"></script>
+
+</body>
+</html>
